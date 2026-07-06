@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Rayan</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+transition:.3s;
+}
+
+body.light{
+background:#f1f5f9;
+color:#111827;
+}
+
+.box{
+width:420px;
+max-width:95%;
+background:#1e293b;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,0,0,.3);
+transition:.3s;
+}
+
+body.light .box{
+background:white;
+}
+
+h2{
+text-align:center;
+margin-bottom:15px;
+}
+
+.tools{
+display:flex;
+gap:10px;
+margin-bottom:10px;
+}
+
+.tools button{
+flex:1;
+}
+
+#chat{
+height:420px;
+overflow-y:auto;
+background:#0f172a;
+padding:10px;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+body.light #chat{
+background:#e5e7eb;
+}
+
+.msg{
+padding:10px;
+margin:8px 0;
+border-radius:10px;
+word-wrap:break-word;
+}
+
+.user{
+background:#2563eb;
+}
+
+.ai{
+background:#374151;
+}
+
+body.light .ai{
+background:#d1d5db;
+color:black;
+}
+
+.input-area{
+display:flex;
+gap:10px;
+}
+
+input{
+flex:1;
+padding:10px;
+border:none;
+border-radius:10px;
+outline:none;
+}
+
+button{
+padding:10px;
+border:none;
+border-radius:10px;
+background:#22c55e;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#16a34a;
+}
+
+.copy{
+margin-top:5px;
+font-size:12px;
+cursor:pointer;
+color:#60a5fa;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+
+<h2>🤖 AI Rayan</h2>
+
+<div class="tools">
+<button id="themeBtn" onclick="toggleTheme()">🌙 Dark</button>
+<button onclick="clearChat()">🗑️ Hapus</button>
+</div>
+
+<div id="chat"></div>
+
+<div class="input-area">
+<input
+type="text"
+id="pesan"
+placeholder="Tulis pesan..."
+autocomplete="off">
+
+<button onclick="kirim()">Kirim</button>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
